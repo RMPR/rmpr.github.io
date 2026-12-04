@@ -1,0 +1,42 @@
+# Builds the hidden /wih page (remote jobs open to EMEA) from the monthly
+# Hacker News "Who is hiring?" thread, and commits it to master.
+#
+# The thread goes up on the first weekday of the month and keeps getting new
+# posts for a few days, so this runs daily for the first ten days and rebuilds
+# the page each time. Run it by hand to rebuild now.
+name: Who is hiring page
+
+on:
+  schedule:
+    - cron: "37 18 1-10 * *"
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "YYYY-MM (empty for the latest thread)"
+        required: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Test the classifier
+        run: python3 -m unittest discover -s tools/wih -p "test_*.py"
+      - name: Build the page
+        env:
+          MONTH: ${{ inputs.month }}
+        run: python3 tools/wih/wih.py ${MONTH:+--month "$MONTH"}
+      - name: Commit if changed
+        run: |
+          git add wih
+          if git diff --cached --quiet; then echo "No change"; exit 0; fi
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "wih: update remote jobs page"
+          git push
