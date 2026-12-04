@@ -85,5 +85,6 @@ exclude:
   - README.md
   - CNAME
   - zaptap/tools
+  - tools
   - zaptap/api
   - zaptap/staticwebapp.config.json
