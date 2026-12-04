@@ -22,7 +22,7 @@ To change what's on the page, change `ACCEPTED` in `classify.py` and `SECTIONS` 
 
 ```bash
 python3 tools/wih/wih.py --stdout                 # print this month's list
-python3 tools/wih/wih.py --month 2026-11 --no-latest   # back-fill an old month
+python3 tools/wih/wih.py --month 2026-11 --no-latest   # (re)build an old month without touching /wih
 python3 -m unittest discover -s tools/wih -p "test_*.py"
 python3 tools/wih/acceptance.py --set heldout --show FN
 ```

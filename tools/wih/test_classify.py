@@ -28,6 +28,7 @@ CASES = [
     # Time zone only
     ("Acme | Engineer | REMOTE, UTC-3 to UTC+3 | Full-time", "TZ"),
     ("Acme | Engineer | REMOTE (US Timezones)", "TZ"),
+    ("Acme | Engineer | REMOTE (US timezones)<p>Overlap with our Boston team matters.", "TZ"),
     ("Acme | Engineer | Remote (within 5 hours of New York)", "TZ"),
     ("Acme | Engineer | Remote<p>You must overlap at least 4 hours with US Eastern time.", "TZ"),
     ("Acme | Engineer | REMOTE (2h CET overlap)", "TZ"),
@@ -45,6 +46,11 @@ CASES = [
     ("Acme | Engineer | REMOTE - USA (100%)", "NO"),
     ("Acme | Canada, US | Full-time | Hybrid/Remote", "NO"),
     ("Acme | Engineer | REMOTE | Full-time<p>US work authorization required.", "NO"),
+    # A time-zone limit plus a US residency or permit requirement is US-only.
+    ("Acme | Engineer | REMOTE (US timezones)<p>You must be authorized to work in the US.", "NO"),
+    ("Acme | Engineer | REMOTE (US timezones)<p>Must be located in the United States.", "NO"),
+    ("Acme | Engineer | REMOTE (US timezones)<p>US work permit required.", "NO"),
+    ("Acme | Engineer | REMOTE (EST)<p>You need a work permit for the US.", "NO"),
     ("Acme | Engineer | REMOTE, anywhere BUT must have the legal right to work in the US", "NO"),
     ("Acme | Engineer | Port Orange, FL | Florida preferred, open to US remote", "NO"),
     ("Acme | Engineer | Berlin | ONSITE | no remote", "NO"),
