@@ -121,9 +121,12 @@ def render(title, thread_id, jobs, year, month, archive=None):
     if archive is None:
         out.append('<p><a href="/wih/">All months</a></p>')
     elif archive:
-        links = " &middot; ".join(f'<a href="/wih{o}/">{MONTHS[int(o[4:]) - 1][:3]} {o[:4]}</a>'
-                                  for o in sorted(archive, reverse=True))
-        out.append(f"<h2>All months</h2><p>{links}</p>")
+        # One line per year, newest first: "2027: Mar · Feb · Jan".
+        years = {}
+        for o in sorted(archive, reverse=True):
+            years.setdefault(o[:4], []).append(f'<a href="/wih{o}/">{MONTHS[int(o[4:]) - 1][:3]}</a>')
+        lines = "<br>\n".join(f"<strong>{y}:</strong> " + " &middot; ".join(links) for y, links in years.items())
+        out.append(f"<h2>All months</h2><p>{lines}</p>")
     return "\n".join(out) + "\n"
 
 
