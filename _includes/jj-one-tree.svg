@@ -1,0 +1,25 @@
+<svg viewBox="0 0 430 322" role="img" aria-label="One master branch with my commits stacked on top of origin/master. One commit becomes a build-fix PR, two others become a feature PR, and an LLM change on top is still being reviewed." font-family="'IBM Plex Mono', monospace" style="display:block;width:100%;max-width:430px;height:auto;margin:1.5rem auto">
+<text x="24" y="22" font-size="14" font-weight="600" text-anchor="start" fill="currentColor" opacity="1">master</text>
+<text x="92" y="22" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="0.75">(build and test everything here)</text>
+<path d="M32 46V300" fill="none" stroke="currentColor" stroke-width="2" opacity=".45" />
+<circle cx="32" cy="50" r="8" style="fill:var(--accent, #4f9bc9)"/>
+<text x="52" y="55" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="1">LLM change</text>
+<circle cx="32" cy="100" r="8" style="fill:var(--accent, #4f9bc9)"/>
+<text x="52" y="105" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="1">fixup docs</text>
+<circle cx="32" cy="150" r="8" style="fill:var(--accent, #4f9bc9)"/>
+<text x="52" y="155" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="1">new feature</text>
+<circle cx="32" cy="200" r="8" style="fill:var(--accent, #4f9bc9)"/>
+<text x="52" y="205" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="1">fix the build</text>
+<circle cx="32" cy="250" r="8" style="fill:currentColor"/>
+<text x="52" y="255" font-size="14" font-weight="600" text-anchor="start" fill="currentColor" opacity="1">origin/master</text>
+<circle cx="32" cy="300" r="8" style="fill:currentColor"/>
+<text x="52" y="305" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="0.75">older commits</text>
+<text x="256" y="55" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="0.75">still reviewing it</text>
+<path d="M178 92h8v66h-8" fill="none" stroke-width="2" style="stroke:var(--accent, #4f9bc9)"/>
+<path d="M186 125H248M241 120L248 125L241 130" fill="none" stroke-width="2" style="stroke:var(--accent, #4f9bc9)"/>
+<rect x="256" y="107" width="150" height="36" rx="6" fill="none" stroke-width="2" style="stroke:var(--accent, #4f9bc9)"/>
+<text x="331" y="130" font-size="14" font-weight="400" text-anchor="middle" fill="currentColor" opacity="1">PR: feature</text>
+<path d="M176 200H248M241 195L248 200L241 205" fill="none" stroke-width="2" style="stroke:var(--accent, #4f9bc9)"/>
+<rect x="256" y="182" width="150" height="36" rx="6" fill="none" stroke-width="2" style="stroke:var(--accent, #4f9bc9)"/>
+<text x="331" y="205" font-size="14" font-weight="400" text-anchor="middle" fill="currentColor" opacity="1">PR: build-fix</text>
+</svg>
