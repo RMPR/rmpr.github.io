@@ -1,0 +1,27 @@
+<svg viewBox="0 0 470 272" role="img" aria-label="Before the merge, my editor change sits on top of origin/master. After it is merged upstream, rebasing skips my copy and only my other change remains on top." font-family="'IBM Plex Mono', monospace" style="display:block;width:100%;max-width:470px;height:auto;margin:1.5rem auto">
+<text x="16" y="22" font-size="14" font-weight="600" text-anchor="start" fill="currentColor" opacity="1">while the PR is open</text>
+<text x="256" y="22" font-size="14" font-weight="600" text-anchor="start" fill="currentColor" opacity="1">after it is merged</text>
+<path d="M24 50V200" fill="none" stroke="currentColor" stroke-width="2" opacity=".45" />
+<path d="M264 50V250" fill="none" stroke="currentColor" stroke-width="2" opacity=".45" />
+<circle cx="24" cy="50" r="8" style="fill:var(--accent, #4f9bc9)"/>
+<text x="42" y="55" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="1">other change</text>
+<circle cx="24" cy="100" r="8" style="fill:var(--accent, #4f9bc9)"/>
+<text x="42" y="105" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="1">editor change</text>
+<circle cx="24" cy="150" r="8" style="fill:currentColor"/>
+<text x="42" y="155" font-size="14" font-weight="600" text-anchor="start" fill="currentColor" opacity="1">origin/master</text>
+<circle cx="24" cy="200" r="8" style="fill:currentColor"/>
+<text x="42" y="205" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="0.75">older commits</text>
+<circle cx="264" cy="50" r="8" style="fill:var(--accent, #4f9bc9)"/>
+<text x="282" y="55" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="1">other change</text>
+<circle cx="264" cy="100" r="8" style="fill:currentColor"/>
+<text x="282" y="105" font-size="14" font-weight="600" text-anchor="start" fill="currentColor" opacity="1">origin/master</text>
+<circle cx="264" cy="150" r="8" style="fill:currentColor"/>
+<text x="282" y="155" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="1">editor change</text>
+<circle cx="264" cy="200" r="8" style="fill:currentColor"/>
+<text x="282" y="205" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="1">someone's commit</text>
+<circle cx="264" cy="250" r="8" style="fill:currentColor"/>
+<text x="282" y="255" font-size="14" font-weight="400" text-anchor="start" fill="currentColor" opacity="0.75">older commits</text>
+<path d="M182 75H240M233 70L240 75L233 80" fill="none" stroke-width="2" style="stroke:var(--accent, #4f9bc9)"/>
+<text x="210" y="64" font-size="13" font-weight="400" text-anchor="middle" fill="currentColor" opacity="0.75">rebase</text>
+<text x="282" y="171" font-size="11" font-weight="400" text-anchor="start" fill="currentColor" opacity="0.75">(merged, so git skips mine)</text>
+</svg>
