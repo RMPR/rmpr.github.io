@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-I try to master Vim, sometimes I write a post here.
+I write software, break my setup, and sometimes write a post about it.
 
 ### Contact me
 
